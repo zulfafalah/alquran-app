@@ -178,7 +178,7 @@ class Verse(models.Model):
 
     class Meta:
         verbose_name = _("Verse")
-        verbose_name_plural = _("Verses")
+        verbose_name_plural = _("Ayat")
         ordering = ['surah__number', 'number']
         unique_together = ['surah', 'number']
         indexes = [

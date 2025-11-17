@@ -80,13 +80,13 @@
         <div class="islamic-dashboard-card p-6">
             <div class="flex items-center justify-between">
                 <div>
-                    <p class="text-sm font-medium text-gray-600">Total Verses</p>
+                    <p class="text-sm font-medium text-gray-600">Total Ayat</p>
                     <p class="islamic-stat-number">{{ stats.verses_count|default:"0" }}</p>
                 </div>
                 <div class="text-3xl text-blue-600">✨</div>
             </div>
             <p class="text-xs text-gray-500 mt-2">
-                {% if stats.verses_count %}{{ stats.verses_count }} verses available{% else %}No verses added yet{% endif %}
+                {% if stats.verses_count %}{{ stats.verses_count }} ayat tersedia{% else %}Belum ada ayat{% endif %}
             </p>
         </div>
 

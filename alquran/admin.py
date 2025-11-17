@@ -42,7 +42,7 @@ class ThemeAdmin(ModelAdmin):
             verses_count_annotated=models.Count('verses')
         )
 
-    @display(description=_("Verses Count"), ordering='verses_count_annotated')
+    @display(description=_("Jumlah Ayat"), ordering='verses_count_annotated')
     def verses_count(self, obj):
         """Display the count of verses for this theme."""
         return getattr(obj, 'verses_count_annotated', 0)
@@ -159,7 +159,7 @@ class SurahAdmin(ModelAdmin):
             obj.get_revelation_type_display()
         )
 
-    @display(description=_('Verses Progress'))
+    @display(description=_('Progress Ayat'))
     def verses_progress(self, obj):
         """Show verse completion progress."""
         verse_count = getattr(obj, 'actual_verse_count', 0)
@@ -169,7 +169,7 @@ class SurahAdmin(ModelAdmin):
         return format_html(
             '<div style="width: 100px; background: #f0f0f0; border-radius: 10px; overflow: hidden;">'
             '<div style="width: {}%; background: #2D5A27; height: 20px; border-radius: 10px;"></div>'
-            '</div><small>{}/{} verses</small>',
+            '</div><small>{}/{} ayat</small>',
             percentage,
             verse_count,
             total_verses

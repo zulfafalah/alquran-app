@@ -409,7 +409,7 @@ UNFOLD = {
                         "link": "/admin/alquran/surah/",
                     },
                     {
-                        "title": "Verses",
+                        "title": "Ayat",
                         "icon": "format_quote",
                         "link": "/admin/alquran/verse/",
                     },
